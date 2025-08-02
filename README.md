@@ -36,7 +36,7 @@ sentiment_app/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/sentiment_app.git
+git clone https://github.com/aman-sharma05/sentiment-analysis.git
 cd sentiment_app
 ```
 
@@ -49,7 +49,7 @@ pip install -r requirements.txt
 ### 3. Train the model (optional if `.pkl` files are missing)
 
 ```bash
-python model_train.py
+python train_model.py
 ```
 
 ### 4. Launch the app
